@@ -8,7 +8,7 @@ This PC Engine module is more accurate than the Beetle PC Engine Fast module, at
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
