@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pce\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-29 00:20i\n"
-"PO-Revision-Date: 2026-12-16 21:23+0000\n"
+"PO-Revision-Date: 2026-12-18 18:06+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pce/es_es/>\n"
 "Language: es_es\n"
@@ -195,7 +195,7 @@ msgstr "Selecciona la relación de aspecto del contenido. Esta opción solo surt
 
 msgctxt "#30048"
 msgid "Auto"
-msgstr "Selección automática"
+msgstr "Automático"
 
 msgctxt "#30049"
 msgid "Uncorrected"
