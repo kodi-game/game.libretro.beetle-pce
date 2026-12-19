@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pce\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-29 00:20i\n"
-"PO-Revision-Date: 2026-12-18 18:06+0000\n"
+"PO-Revision-Date: 2026-12-19 09:53+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pce/es_es/>\n"
 "Language: es_es\n"
@@ -43,7 +43,7 @@ msgstr "Fuerza de la Fusión en Alta Resolución"
 
 msgctxt "#30005"
 msgid "Show Horizontal Overscan"
-msgstr "Mostrar Sobrebarrido Horizontal"
+msgstr "Mostrar Overscan Horizontal"
 
 msgctxt "#30006"
 msgid "Initial Scanline"
@@ -55,7 +55,7 @@ msgstr "Línea de Barrido Final"
 
 msgctxt "#30008"
 msgid "PSG Audio Chip (Restart Required)"
-msgstr "Chip de Audio PSG (Es Necesario Reiniciar)"
+msgstr "Chip de Audio PSG (Requiere Reiniciar)"
 
 msgctxt "#30009"
 msgid "Owl Resampler Quality"
@@ -155,15 +155,15 @@ msgstr "Turbo II del Puerto 5"
 
 msgctxt "#30033"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Caché de Imagen de CD (Es Necesario Reiniciar)"
+msgstr "Caché de Imagen de CD (Requiere Reiniciar)"
 
 msgctxt "#30034"
 msgid "CD Bios (Restart Required)"
-msgstr "BIOS del CD (Es Necesario Reiniciar)"
+msgstr "BIOS del CD (Requiere Reiniciar)"
 
 msgctxt "#30035"
 msgid "Arcade Card (Restart Required)"
-msgstr "Arcade Card (Es Necesario Reiniciar)"
+msgstr "Arcade Card (Requiere Reiniciar)"
 
 msgctxt "#30041"
 msgid "No Sprite Limit"
@@ -279,23 +279,23 @@ msgstr "Activa la emulación de un Multitap para hasta cinco jugadores. Solo es 
 
 msgctxt "#30069"
 msgid "Choose if port 1 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 1 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 1 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30070"
 msgid "Choose if port 2 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 2 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 2 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30071"
 msgid "Choose if port 3 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 3 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 3 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30072"
 msgid "Choose if port 4 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 4 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 4 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30073"
 msgid "Choose if port 5 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
-msgstr "Indica si el mando del puerto 5 debería ser uno de 2 o 6 botones por defecto. Esta opción se aplica únicamente al iniciar el núcleo: para cambiar el tipo de mando mientras se ejecuta un contenido, es necesario usar el botón de cambio de modo. NOTA: los mandos de 6 botones pueden producir comportamientos extraños en juegos que no sean compatibles."
+msgstr "Indica si el mando del puerto 5 es por defecto de 2 o de 6 botones. Esta opción solo se aplica al iniciar el núcleo; para cambiarlo mientras se ejecuta el contenido, usar el botón 'Cambio de Modo'. NOTA: el mando de 6 botones puede comportarse de forma extraña en juegos no compatibles."
 
 msgctxt "#30074"
 msgid "Enable turbo buttons. Hotkeys (buttons III and IV) can behave as either toggle switches or dedicated (hold to use) turbo buttons."
@@ -307,7 +307,7 @@ msgstr "Alternar"
 
 msgctxt "#30076"
 msgid "Dedicated"
-msgstr "Botones dedicados"
+msgstr "Dedicado"
 
 msgctxt "#30077"
 msgid "Assign RetroPad's L3/R3 buttons as turbo hotkeys instead of buttons III and IV. Works only in 'Toggle' mode and only as long as nothing is assigned to the L3/R3 buttons. You can avoid remapping buttons III and IV when switching to 6-button controller mode with this."
