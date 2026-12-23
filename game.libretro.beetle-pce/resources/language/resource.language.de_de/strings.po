@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pce\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-29 00:20i\n"
-"PO-Revision-Date: 2026-12-18 18:06+0000\n"
+"PO-Revision-Date: 2026-12-23 10:49+0000\n"
 "Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pce/de_de/>\n"
 "Language: de_de\n"
@@ -187,11 +187,11 @@ msgstr "Seitenverhältnis, Bildausschnitt und andere Bildausgabeparameter anpass
 
 msgctxt "#30046"
 msgid "Composite tries to recreate the original console output and can show more details in some games."
-msgstr "\"Composite\" versucht, die Originalausgabe der Konsole nachzubilden und kann in einigen Spielen mehr Details darstellen."
+msgstr "Composite versucht, die Originalausgabe der Konsole nachzubilden und kann in einigen Spielen mehr Details darstellen."
 
 msgctxt "#30047"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Das bevorzugte Seitenverhältnis des Inhalts auswählen. Dies wird nur angewendet, wenn das Seitenverhältnis von RetroArch in den Videoeinstellungen auf \"Wie von Core vorgesehen\" eingestellt ist."
+msgstr "Das bevorzugte Seitenverhältnis des Inhalts auswählen. Dies wird nur angewendet, wenn das Seitenverhältnis von RetroArch in den Videoeinstellungen auf „Wie von Core vorgesehen“ eingestellt ist."
 
 msgctxt "#30048"
 msgid "Auto"
@@ -203,7 +203,7 @@ msgstr "Unkorrigiert"
 
 msgctxt "#30050"
 msgid "'Auto' will allow the resolution to change. 'Low Resolution' can crush pixels. 'High Resolution' will stay on the maximum width."
-msgstr "\"Automatisch\" erlaubt eine Änderung der Auflösung. Bei \"Niedrige Auflösung\" können Pixel zerdrückt werden. \"Hohe Auflösung\" erzwingt die maximale Breite."
+msgstr "„Automatisch“ erlaubt eine Änderung der Auflösung. Bei „Niedrige Auflösung“ können Pixel zerdrückt werden. „Hohe Auflösung“ erzwingt die maximale Breite."
 
 msgctxt "#30051"
 msgid "Low Resolution"
@@ -215,11 +215,11 @@ msgstr "Hohe Auflösung"
 
 msgctxt "#30053"
 msgid "Blend pixels together when in High Resolution mode. Higher values will blur the picture more."
-msgstr "Im \"Hohe Auflösung\"-Modus die Pixel zusammenblenden. Höhere Werte lassen das Bild stärker verschwimmen."
+msgstr "Im „Hohe Auflösung“-Modus die Pixel zusammenblenden. Höhere Werte lassen das Bild stärker verschwimmen."
 
 msgctxt "#30054"
 msgid "'Auto' will try to adapt to games, cropping empty areas."
-msgstr "\"Automatisch\" versucht, sich den Spielen anzupassen und leere Bereiche abzuschneiden."
+msgstr "„Automatisch“ versucht, sich den Spielen anzupassen und leere Bereiche abzuschneiden."
 
 msgctxt "#30055"
 msgid "First rendered scanline. Higher values will crop the top of the image."
@@ -347,7 +347,7 @@ msgstr "Das komplette Abbild beim Start in den Arbeitsspeicher laden. Kann die L
 
 msgctxt "#30086"
 msgid "Most games can run on 'System Card 3'. 'Games Express' is needed for several unlicensed games."
-msgstr "Die meisten Spiele können auf \"System Card 3\" laufen. \"Games Express\" wird für einige nicht lizenzierte Spiele benötigt."
+msgstr "Die meisten Spiele können auf „System Card 3“ laufen. „Games Express“ wird für einige unlizenzierte Spiele benötigt."
 
 msgctxt "#30087"
 msgid "Leave this option enabled to allow enhanced modes of ACD-enhanced SCD games."
