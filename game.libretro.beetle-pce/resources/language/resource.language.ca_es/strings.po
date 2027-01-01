@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pce\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-29 00:20i\n"
-"PO-Revision-Date: 2026-12-15 11:40+0000\n"
+"PO-Revision-Date: 2027-01-01 03:01+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pce/ca_es/>\n"
 "Language: ca_es\n"
@@ -39,7 +39,7 @@ msgstr "Escalat de la resolució"
 
 msgctxt "#30004"
 msgid "High Resolution Blending Strength"
-msgstr "Força la fusió en alta resolució"
+msgstr "Força de la fusió en alta resolució"
 
 msgctxt "#30005"
 msgid "Show Horizontal Overscan"
@@ -75,11 +75,11 @@ msgstr "Permet direccions oposades"
 
 msgctxt "#30013"
 msgid "Disable Soft Reset (RUN+SELECT)"
-msgstr "Deshabilitar reinici per programari (RUN+SELECT)"
+msgstr "Inhabilita el reinici per programari (RUN+SELECT)"
 
 msgctxt "#30014"
 msgid "Multitap 5-port Controller"
-msgstr "Controlador multitap per 5 controladors"
+msgstr "Controlador multitap per a 5 controladors"
 
 msgctxt "#30015"
 msgid "P1 Default Joypad Type"
@@ -107,7 +107,7 @@ msgstr "Mode de tecla d'accés ràpid del turbo"
 
 msgctxt "#30021"
 msgid "Alternate Turbo Hotkey"
-msgstr "Tecles d'accés ràpid alternatives pel turbo"
+msgstr "Tecla d'accés ràpid alternativa per activar el turbo"
 
 msgctxt "#30022"
 msgid "Turbo Speed"
@@ -175,7 +175,7 @@ msgstr "Multiplicador de velocitat de la CPU"
 
 msgctxt "#30043"
 msgid "Show Multitap, Mouse, Turbo Buttons and advanced parameters. NOTE: You may need to go back in game and re-enter the menu to refresh the list."
-msgstr "Mostra els ajustaments de Multitap, del ratolí, dels botons turbo i altres paràmetres avançats. NOTA: És possible que calgui tornar al joc i després al menú ràpid perquè funcioni."
+msgstr "Mostra els ajustaments de Multitap, del ratolí, dels botons turbo i altres paràmetres avançats. NOTA: És possible que calgui tornar al joc i tornar a entrar al menú per actualitzar la llista."
 
 msgctxt "#30044"
 msgid "Video"
@@ -183,7 +183,7 @@ msgstr "Vídeo"
 
 msgctxt "#30045"
 msgid "Configure aspect ratio, display cropping and other image output parameters."
-msgstr "Canvia les opcions de relació d'aspecte, omissió de fotogrames i altres ajustaments de la sortida d'imatge."
+msgstr "Canvia les opcions de relació d'aspecte, retall de la imatge i altres ajustaments de la sortida d'imatge."
 
 msgctxt "#30046"
 msgid "Composite tries to recreate the original console output and can show more details in some games."
@@ -251,7 +251,7 @@ msgstr "HuC6280 representa el PC Engine original, HuC6280A el SuperGrafx i CoreG
 
 msgctxt "#30062"
 msgid "Higher values give better signal-to-noise ratio and preservation of higher frequencies but increase the computation cost and may cause higher latency and clipping if the volume is set too high."
-msgstr "Valors alts produeixen una millor relació senyal/soroll i manté les freqüències agudes, per augmenta el cost del rendiment i pot provocar més latència i sorolls si el volum està massa alt."
+msgstr "Valors alts produeixen una millor relació senyal/soroll i mantenen les freqüències agudes, però augmenten el cost del rendiment i poden provocar més latència i sorolls si el volum està massa alt."
 
 msgctxt "#30063"
 msgid "Input"
@@ -267,7 +267,7 @@ msgstr "Valors més alts faran que el ratolí es mogui més ràpidament."
 
 msgctxt "#30066"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Habilita aquesta opció per permetre alternar o mantenir les direccions esquerra i dreta (o amunt i avall) al mateix temps. Pot provocar errors en el moviment."
+msgstr "Habilita aquesta opció per permetre prémer, alternar ràpidament o mantenir les direccions esquerra i dreta (o amunt i avall) al mateix temps. Pot provocar errors en el moviment."
 
 msgctxt "#30067"
 msgid "When RUN and SELECT are pressed simultaneously, disable both buttons temporarily instead of resetting."
@@ -275,7 +275,7 @@ msgstr "En prémer RUN i SELECT de manera simultània, es desactivaran els dos b
 
 msgctxt "#30068"
 msgid "Enable up to 5-player multitap emulation. Disabling this is only needed in some cases (e.g. Cho Aniki)."
-msgstr "Habilita l'emulació fins a 5 jugadors. Deshabilitar aquesta opció només és necessari en alguns casos (per exemple Cho Aniki)."
+msgstr "Habilita l'emulació de multitap de fins a 5 jugadors. Inhabilitar aquesta opció només és necessari en alguns casos (per exemple Cho Aniki)."
 
 msgctxt "#30069"
 msgid "Choose if port 1 joypad should be 2 or 6 buttons by default. This option is only applied when the core starts, if you want to switch while content is running, use the 'Mode Switch' button. NOTE: 6 buttons joypad can have weird behaviors in non compatible games."
@@ -299,7 +299,7 @@ msgstr "Indica si el controlador del port 5 ha de tenir 2 o 6 botons per defecte
 
 msgctxt "#30074"
 msgid "Enable turbo buttons. Hotkeys (buttons III and IV) can behave as either toggle switches or dedicated (hold to use) turbo buttons."
-msgstr "Habilita els botons turbo. Les tecles d'accés ràpid (botons III i IV) poden fer de commutadors o de botons de turbo (si es mantenen clicats)."
+msgstr "Habilita els botons turbo. Les tecles d'accés ràpid (botons III i IV) poden fer de commutadors o de botons de turbo (si es mantenen premuts)."
 
 msgctxt "#30075"
 msgid "Toggle"
@@ -311,7 +311,7 @@ msgstr "Dedicat"
 
 msgctxt "#30077"
 msgid "Assign RetroPad's L3/R3 buttons as turbo hotkeys instead of buttons III and IV. Works only in 'Toggle' mode and only as long as nothing is assigned to the L3/R3 buttons. You can avoid remapping buttons III and IV when switching to 6-button controller mode with this."
-msgstr "Assigna els botons L3/R3 del RetroPad com a tecla d'accés ràpid per activar/desactivar el turbo en comptes dels botons III i IV. Només funciona si no hi ha una altra funció assignada als botons R3/L3. Amb aquesta opció, no caldrà tornar a assignar els botons III i IV al canviar al controlador de 6 botons."
+msgstr "Assigna els botons L3/R3 del RetroPad com a tecles d'accés ràpid per activar/desactivar el turbo en comptes dels botons III i IV. Només funciona si no hi ha una altra funció assignada als botons R3/L3. Amb aquesta opció, no caldrà tornar a assignar els botons III i IV en canviar al controlador de 6 botons."
 
 msgctxt "#30078"
 msgid "Choose how fast button presses are repeated."
@@ -323,11 +323,11 @@ msgstr "Correccions de l'emulació"
 
 msgctxt "#30080"
 msgid "Configure processor overclocking and emulation accuracy parameters affecting low-level performance and compatibility."
-msgstr "Canvia les opcions de velocitats del processador i de precisió de l'emulador que afecten el rendiment a baix nivell i la compatibilitat."
+msgstr "Canvia les opcions de velocitat del processador i de precisió de l'emulador que afecten el rendiment a baix nivell i la compatibilitat."
 
 msgctxt "#30081"
 msgid "Remove 16-sprites-per-scanline hardware limit. WARNING: May cause graphics glitching on some games (such as Bloody Wolf)."
-msgstr "Elimina el límit de 16 sprites per línia en cada escombrat. AVÍS: Pot causar errors gràfics en alguns jocs (com a Bloody Wolf)."
+msgstr "Elimina el límit de 16 sprites per línia en cada escombrat. AVÍS: Pot causar errors gràfics en alguns jocs (com ara Bloody Wolf)."
 
 msgctxt "#30082"
 msgid "Higher values can reduce slowdowns in games. WARNING: Can cause glitches and crashes."
@@ -339,7 +339,7 @@ msgstr "PC Engine CD"
 
 msgctxt "#30084"
 msgid "Configure settings related to the PC Engine CD emulation."
-msgstr "Canvia la configuració relacionada amb el lector de CD per a PC Engine."
+msgstr "Canvia la configuració relacionada amb l'emulació del CD de PC Engine."
 
 msgctxt "#30085"
 msgid "Load the complete image into memory at startup. Can potentially decrease loading times at the cost of an increased startup time."
@@ -351,15 +351,15 @@ msgstr "La majoria de jocs poden funcionar amb la targeta de sistema 3. Games Ex
 
 msgctxt "#30087"
 msgid "Leave this option enabled to allow enhanced modes of ACD-enhanced SCD games."
-msgstr "Deixa aquesta opció habilitada per permetre els modes millorats en jocs SCD (Super CD-ROM) amb suport per SCD (Arcade CD-ROM)."
+msgstr "Deixa aquesta opció habilitada per permetre els modes millorats en jocs SCD (Super CD-ROM) amb suport per a ACD (Arcade CD-ROM)."
 
 msgctxt "#30088"
 msgid "Higher values enable faster loading times but can cause issues with a couple of games."
-msgstr "Valors alts acceleren els temps de càrrega del joc però pot causar problemes en alguns jocs."
+msgstr "Valors alts acceleren els temps de càrrega del joc però poden causar problemes en alguns jocs."
 
 msgctxt "#30089"
 msgid "Full precision of 12-bits for the MSM5205 ADPCM predictor can reduce whining noise during ADPCM playback."
-msgstr "Activar l'alta precisió amb 12 bits pel sistema predictiu  ADPCM del MSM5202 pot reduir els sorolls en reproduir el so ADPCM."
+msgstr "Activar l'alta precisió amb 12 bits per al predictor ADPCM de l'MSM5205 pot reduir els sorolls en reproduir el so ADPCM."
 
 msgctxt "#30090"
 msgid "CD game only. Setting this volume control too high may cause sample clipping."
